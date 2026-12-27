@@ -1,0 +1,26 @@
+name: ctia_venv
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - "pandas<3"  # rliable does not support pandas 3
+      - numpy
+      - scipy
+      - pyarrow
+      - pyyaml
+      - python-dotenv
+      - requests
+      - gymnasium
+      - stable-baselines3
+      - torch
+      - tensorboard
+      - pvlib
+      - scikit-learn
+      - rliable
+      - matplotlib
+      - seaborn
+      - duckdb
+      - pytest
+      - ruff
